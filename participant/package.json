@@ -1,0 +1,13 @@
+{
+  "name": "fl-participant",
+  "version": "1.0.0",
+  "description": "Federated Learning participant - gRPC client of the Coordinator",
+  "main": "participant.js",
+  "scripts": {
+    "start": "node participant.js"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.10.0",
+    "@grpc/proto-loader": "^0.7.10"
+  }
+}
